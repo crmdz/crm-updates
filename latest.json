@@ -1,5 +1,5 @@
 {
-  "version": "1.23.1",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.23.1.crmupd",
-  "notes": "ربط YouCan مباشر بزر، وتعديلات المتجر تتطبق على الطلبية، وطلبية بلا هاتف تستنى حتى تكمّلها"
+  "version": "1.24.0",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.24.0.crmupd",
+  "notes": "صفحة الطلبيات بالمراحل، نتيجة المكالمة، والتأكيد المتتالي"
 }
