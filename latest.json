@@ -1,5 +1,5 @@
 {
-  "version": "1.21.0",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.21.0.crmupd",
-  "notes": "اللصق الذكي من صورة المحادثة: الصق كابتور والبرنامج يقرا الطلبية وحدو"
+  "version": "1.22.1",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.22.1.crmupd",
+  "notes": "ربط WooCommerce وShopify وYouCan وGoogle Sheets، وحالة مربوط حقيقية لكل منصة"
 }
