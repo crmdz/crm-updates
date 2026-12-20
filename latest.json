@@ -1,5 +1,5 @@
 {
-  "version": "1.31.7",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.31.7.crmupd",
-  "notes": "تصميم جديد لنوع النشاط في الإعدادات وشريط المتجر التجريبي"
+  "version": "1.31.12",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.31.12.crmupd",
+  "notes": "إطار موحد لخيارات الإعدادات، وحجم الخط صغير/متوسط/كبير"
 }
