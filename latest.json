@@ -1,5 +1,5 @@
 {
-  "version": "1.31.3",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.31.3.crmupd",
-  "notes": "معالج بداية جديد: نوع البيع، النشاط، متجر تجريبي أو فارغ"
+  "version": "1.31.7",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.31.7.crmupd",
+  "notes": "تصميم جديد لنوع النشاط في الإعدادات وشريط المتجر التجريبي"
 }
