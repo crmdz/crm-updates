@@ -1,5 +1,5 @@
 {
-  "version": "1.29.3",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.29.3.crmupd",
-  "notes": "تاجر الجملة (تسعير بالكرتون وشرائح، فواتير آجلة، سقف دين، لوحة خاصة)، مسح الباركود بالكاميرا على الحاسوب والهاتف، وتحسينات في الفصحى"
+  "version": "1.30.0",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.30.0.crmupd",
+  "notes": "الجملة: كشف حساب الزبون PDF، والمندوبون وعمولاتهم"
 }
