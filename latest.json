@@ -1,5 +1,5 @@
 {
-  "version": "1.25.1",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.25.1.crmupd",
-  "notes": "إعدادات منظّمة بقائمة جانبية وبحث، ثيمات مريحة للعين، حجم الخط، لغات (عربي/فرنسي/إنجليزي)، وطي القائمة الجانبية"
+  "version": "1.28.1",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.28.1.crmupd",
+  "notes": "لوحة تحكم جديدة قابلة للتخصيص، أنواع النشاط (محل / أونلاين / الاثنان) مع لوحة خاصة بالمحل، ميزة Swap لشركة ZR Express، وتحسين الفصحى"
 }
