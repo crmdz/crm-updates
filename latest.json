@@ -1,5 +1,5 @@
 {
-  "version": "1.37.0",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.37.0.crmupd",
-  "notes": "شاشة دخول جديدة وخطوات بداية بهوية واحدة تتبع لون البرنامج"
+  "version": "1.37.1",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.37.1.crmupd",
+  "notes": "تحسينات أمان: قفل مؤقت بعد محاولات دخول خاطئة، وكلمة سر من 6 أحرف على الأقل"
 }
