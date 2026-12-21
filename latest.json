@@ -1,5 +1,5 @@
 {
-  "version": "1.33.5",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.33.5.crmupd",
-  "notes": "لوحة المحل والجملة: اختيار الفترة، تنبيهات ذكية، خطوط اتجاه"
+  "version": "1.34.2",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.34.2.crmupd",
+  "notes": "شاشة افتتاح، انتقال دائري للوضع الليلي، زر التراجع في الطلبيات، وخطوط الاتجاه في لوحة التحكم دائمًا"
 }
