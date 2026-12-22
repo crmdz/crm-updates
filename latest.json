@@ -1,5 +1,5 @@
 {
-  "version": "1.40.1",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.40.1.crmupd",
-  "notes": "ترتيب جديد لجدولي الطلبيات والمنتجات، وخانة للطلبيات الملغاة، واختصارات لوحة المفاتيح"
+  "version": "1.41.0",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.41.0.crmupd",
+  "notes": "ترتيب جديد لصفحة المنتجات مع اختصارات لوحة المفاتيح، وظهور رسالة التحديث بسرعة"
 }
