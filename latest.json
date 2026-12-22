@@ -1,5 +1,5 @@
 {
-  "version": "1.41.0",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.41.0.crmupd",
-  "notes": "ترتيب جديد لصفحة المنتجات مع اختصارات لوحة المفاتيح، وظهور رسالة التحديث بسرعة"
+  "version": "1.41.1",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.41.1.crmupd",
+  "notes": "توحيد نصوص البرنامج بالعربية الفصحى وتصحيح شرح شركات التوصيل"
 }
