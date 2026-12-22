@@ -1,5 +1,5 @@
 {
-  "version": "1.43.1",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.43.1.crmupd",
-  "notes": "تصحيح أخطاء في نافذة الإرسال والمزامنة مع شركات التوصيل وفي صفحة التتبّع"
+  "version": "1.44.0",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.44.0.crmupd",
+  "notes": "مزامنة تعديلات الطلبيات مع المتجر وشركة التوصيل قبل الشحن، قفل الطلبية بعد خروجها، ونظام Swap جديد"
 }
