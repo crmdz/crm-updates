@@ -1,5 +1,5 @@
 {
-  "version": "1.44.0",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.44.0.crmupd",
-  "notes": "مزامنة تعديلات الطلبيات مع المتجر وشركة التوصيل قبل الشحن، قفل الطلبية بعد خروجها، ونظام Swap جديد"
+  "version": "1.44.1",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.44.1.crmupd",
+  "notes": "Swap: اقتراح زبائن لهم طلبيات تنتظر والاختيار لك، تأكيد أخير قبل التسجيل، وإصلاح خطأ في المخزون عند التراجع عن طلبيتين"
 }
