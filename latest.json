@@ -1,5 +1,5 @@
 {
-  "version": "1.42.2",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.42.2.crmupd",
-  "notes": "شعارات شركات التوصيل في صفحة الشركات والتتبّع والطلبيات وملصق الطرد"
+  "version": "1.43.0",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.43.0.crmupd",
+  "notes": "إضافة شركة E-Com Delivery وحذف Speed Delivery من القائمة"
 }
