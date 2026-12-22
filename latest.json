@@ -1,5 +1,5 @@
 {
-  "version": "1.39.0",
-  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.39.0.crmupd",
-  "notes": "صفحة المنتجات بأسلوب لوحة التحكم: تنبيهات ذكية، قيمة المخزون والربح المتوقع، وخط المبيعات"
+  "version": "1.39.1",
+  "url": "https://raw.githubusercontent.com/crmdz/crm-updates/main/updates/CRM-mise-a-jour-1.39.1.crmupd",
+  "notes": "إصلاح: أيقونة TAKO تظهر على سطح المكتب بدل الأيقونة القديمة"
 }
